@@ -1,3 +1,5 @@
+> **Modern Linux candidate:** See [the Ubuntu 26.04 / stock-kernel EVE guide](modern/README.md). It is experimental pending real-hardware verification. The instructions below are the historical 19.10 path; do not use them on a modern installation.
+
 # NOTE: Everything working in 2022 only in ubuntu 19.10 with apt sources changed to old-releases repos 
 
 # Tested not working on Ubuntu 20.04, Ubuntu 21.10, Elementary OS 6.1, PopOS, Kubuntu 20.04, and, Debian 11
